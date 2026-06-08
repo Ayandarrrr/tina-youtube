@@ -1,4 +1,4 @@
-# FakeTube — YouTube Homepage Clone
+#  YouTube Homepage Clone
 
 A responsive YouTube homepage clone built for the Zaio assignment.
 
