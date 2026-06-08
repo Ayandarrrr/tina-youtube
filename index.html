@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUTUBE</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <input type="checkbox" id="sidebar-toggle" class="nav-toggle" hidden />
+  <input type="checkbox" id="search-toggle" class="nav-toggle" hidden />
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <label class="icon-btn menu-btn" for="sidebar-toggle" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" fill="currentColor"/></svg>
+      </label>
+      <a href="#" class="logo" aria-label="FakeTube home">
+        <svg viewBox="0 0 90 20" class="logo-icon" aria-hidden="true">
+          <path d="M27.9 4.2v11.6h2.4V4.2h-2.4zm8.1 0v11.6h2.4V4.2H36zm-4 0v11.6h2.4V4.2h-2.4z" fill="#FF0000"/>
+          <path d="M14.5 4.2L8.2 11.5V4.2H5.8v11.6h2.4V8.3l6.3 7.5h2.4V4.2h-2.4z" fill="#FF0000"/>
+          <rect x="0" y="2" width="28" height="16" rx="4" fill="#FF0000"/>
+          <polygon points="11,6 11,14 18,10" fill="white"/>
+        </svg>
+        <span class="logo-text">YOUTUBE</span>
+      </a>
+    </div>
+
+    <div class="search-container">
+      <form class="search-form" role="search">
+        <input
+          type="search"
+          class="search-input"
+          placeholder="Search"
+          aria-label="Search videos"
+        />
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C8.01 14 6 11.99 6 9.5S8.01 5 10.5 5 15 7.01 15 9.5 12.99 14 10.5 14z" fill="currentColor"/></svg>
+        </button>
+      </form>
+      <button class="icon-btn mic-btn" aria-label="Search with your voice">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 14.2 14.47 16 12 16s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V20c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z" fill="currentColor"/></svg>
+      </button>
+    </div>
+
+    <div class="header-right">
+      <label class="icon-btn mobile-search-btn" for="search-toggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C8.01 14 6 11.99 6 9.5S8.01 5 10.5 5 15 7.01 15 9.5 12.99 14 10.5 14z" fill="currentColor"/></svg>
+      </label>
+      <button class="icon-btn" id="dark-mode-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="24" height="24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 00-1.41 0 .996.996 0 000 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 00-1.41 0 .996.996 0 000 1.41l1.06 1.06c.39.39 1.03.39 1.41 0a.996.996 0 000-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 000-1.41.996.996 0 00-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 000-1.41.996.996 0 00-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" fill="currentColor"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="24" height="24"><path d="M12 3a9 9 0 109 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 01-4.4 2.26 5.403 5.403 0 01-3.14-9.8c-.44-.06-.9-.1-1.36-.1z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Create">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M14 13h-3v3H9v-3H6v-2h3V8h2v3h3v2zm3-7H3v12h14v-6.39l4 1.83V8.56l-4 1.83V6m1-1v3.83L22 7.3V17h-2V9.83L15 8.17V5h3z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M10 20h4c0 1.1-.9 2-2 2s-2-.9-2-2zm9-4.32V11c0-3.08-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v4.68l-2 2v1h18v-1l-2-2z" fill="currentColor"/></svg>
+      </button>
+      <button class="avatar-btn" aria-label="Account menu">
+        <span class="avatar">T</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Main navigation">
+      <nav class="sidebar-nav">
+        <a href="#" class="sidebar-item active">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" fill="currentColor"/></svg>
+          <span>Home</span>
+        </a>
+        <a href="#" class="sidebar-item">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M17.77 10.32c-.77-.32-1.2-.5-1.2-.5L18 9.06c1.84-.96 2.53-3.23 1.21-5.1-.82-1.26-2.21-1.9-3.55-1.9-1.08 0-2.14.39-2.99 1.12L12 4.5 10.53 3.18C9.68 2.45 8.62 2.06 7.54 2.06 6.2 2.06 4.81 2.7 3.99 3.96 2.67 5.83 3.36 8.1 5.2 9.06l1.43.76s-.43.18-1.2.5C3.05 11.24 1 13.36 1 16.06v1.94h22v-1.94c0-2.7-2.05-4.82-5.23-5.74z" fill="currentColor"/></svg>
+          <span>Shorts</span>
+        </a>
+        <a href="#" class="sidebar-item">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M10 18v-6H4l6-6v6h6l-6 6zm8-4v-6h-6l6-6v6h6l-6 6z" fill="currentColor"/></svg>
+          <span>Subscriptions</span>
+        </a>
+        <hr class="sidebar-divider" />
+        <a href="#" class="sidebar-item">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12zM10 9h8v2h-8zm0 3h4v2h-4zm0-6h8v2h-8z" fill="currentColor"/></svg>
+          <span>Library</span>
+        </a>
+        <a href="#" class="sidebar-item">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" fill="currentColor"/></svg>
+          <span>Music</span>
+        </a>
+        <a href="#" class="sidebar-item">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg>
+          <span>History</span>
+        </a>
+        <hr class="sidebar-divider" />
+        <p class="sidebar-heading">Subscriptions</p>
+        <a href="#" class="sidebar-item channel-item">
+          <span class="channel-avatar">M</span>
+          <span>MrBeast</span>
+        </a>
+        <a href="#" class="sidebar-item channel-item">
+          <span class="channel-avatar">K</span>
+          <span>Kurzgesagt</span>
+        </a>
+        <a href="#" class="sidebar-item channel-item">
+          <span class="channel-avatar">F</span>
+          <span>Fireship</span>
+        </a>
+      </nav>
+    </aside>
+
+    <label class="sidebar-overlay" for="sidebar-toggle" aria-hidden="true"></label>
+
+    <!-- Main content -->
+    <main class="main-content" id="main-content">
+      <!-- Category chips -->
+      <div class="category-chips">
+        <button class="chip active">All</button>
+        <button class="chip">Music</button>
+        <button class="chip">Gaming</button>
+        <button class="chip">Live</button>
+        <button class="chip">Coding</button>
+        <button class="chip">Comedy</button>
+        <button class="chip">News</button>
+        <button class="chip">Sports</button>
+        <button class="chip">Learning</button>
+      </div>
+
+      <!-- Video grid -->
+      <div class="video-grid" role="list">
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt1/640/360" alt="I Built a YouTube Clone in One Day (Beginner Friendly)" loading="lazy" />
+            <span class="duration-badge">12:34</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">F</div>
+            <div class="video-details">
+              <h3 class="video-title">I Built a YouTube Clone in One Day (Beginner Friendly)</h3>
+              <div class="video-meta">
+                <span>Fireship</span>
+                <span>2.1M views</span>
+                <span>3 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt2/640/360" alt="Lo-Fi Beats to Study/Relax To — 24/7 Live Stream" loading="lazy" />
+            <span class="duration-badge live">LIVE</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">C</div>
+            <div class="video-details">
+              <h3 class="video-title">Lo-Fi Beats to Study/Relax To — 24/7 Live Stream</h3>
+              <div class="video-meta">
+                <span>ChillHop Music</span>
+                <span>45K watching</span>
+                <span>Live</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt3/640/360" alt="Minecraft Speedrun World Record — INSANE!" loading="lazy" />
+            <span class="duration-badge">18:22</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">D</div>
+            <div class="video-details">
+              <h3 class="video-title">Minecraft Speedrun World Record — INSANE!</h3>
+              <div class="video-meta">
+                <span>Dream</span>
+                <span>8.7M views</span>
+                <span>1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt4/640/360" alt="The Universe in a Nutshell — What Is Dark Matter?" loading="lazy" />
+            <span class="duration-badge">9:47</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">K</div>
+            <div class="video-details">
+              <h3 class="video-title">The Universe in a Nutshell — What Is Dark Matter?</h3>
+              <div class="video-meta">
+                <span>Kurzgesagt</span>
+                <span>12M views</span>
+                <span>2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt5/640/360" alt="I Gave Strangers $1,000,000 Each" loading="lazy" />
+            <span class="duration-badge">15:03</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">M</div>
+            <div class="video-details">
+              <h3 class="video-title">I Gave Strangers $1,000,000 Each</h3>
+              <div class="video-meta">
+                <span>MrBeast</span>
+                <span>98M views</span>
+                <span>1 month ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt6/640/360" alt="React vs Vue vs Svelte — Which Should You Learn in 2026?" loading="lazy" />
+            <span class="duration-badge">22:15</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">T</div>
+            <div class="video-details">
+              <h3 class="video-title">React vs Vue vs Svelte — Which Should You Learn in 2026?</h3>
+              <div class="video-meta">
+                <span>Traversy Media</span>
+                <span>456K views</span>
+                <span>5 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt7/640/360" alt="Champions League Final Highlights 2026" loading="lazy" />
+            <span class="duration-badge">10:45</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">E</div>
+            <div class="video-details">
+              <h3 class="video-title">Champions League Final Highlights 2026</h3>
+              <div class="video-meta">
+                <span>ESPN FC</span>
+                <span>3.2M views</span>
+                <span>2 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt8/640/360" alt="Breaking: Major Tech Announcement Today" loading="lazy" />
+            <span class="duration-badge">8:30</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">N</div>
+            <div class="video-details">
+              <h3 class="video-title">Breaking: Major Tech Announcement Today</h3>
+              <div class="video-meta">
+                <span>CNBC</span>
+                <span>890K views</span>
+                <span>6 hours ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt9/640/360" alt="Learn JavaScript in 60 Minutes — Full Course" loading="lazy" />
+            <span class="duration-badge">1:02:18</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">f</div>
+            <div class="video-details">
+              <h3 class="video-title">Learn JavaScript in 60 Minutes — Full Course</h3>
+              <div class="video-meta">
+                <span>freeCodeCamp</span>
+                <span>5.6M views</span>
+                <span>3 months ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt10/640/360" alt="Stand-Up Comedy Special — Best Jokes of 2026" loading="lazy" />
+            <span class="duration-badge">45:00</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">N</div>
+            <div class="video-details">
+              <h3 class="video-title">Stand-Up Comedy Special — Best Jokes of 2026</h3>
+              <div class="video-meta">
+                <span>Netflix Is A Joke</span>
+                <span>1.4M views</span>
+                <span>4 days ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt11/640/360" alt="Valorant Pro Tips — Rank Up Fast" loading="lazy" />
+            <span class="duration-badge">14:55</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">T</div>
+            <div class="video-details">
+              <h3 class="video-title">Valorant Pro Tips — Rank Up Fast</h3>
+              <div class="video-meta">
+                <span>TenZ</span>
+                <span>720K views</span>
+                <span>1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" role="listitem">
+          <div class="thumbnail-container">
+            <img src="https://picsum.photos/seed/yt12/640/360" alt="Morning Jazz &amp; Coffee Smooth Vibes" loading="lazy" />
+            <span class="duration-badge">3:22:00</span>
+          </div>
+          <div class="video-info">
+            <div class="video-avatar" aria-hidden="true">J</div>
+            <div class="video-details">
+              <h3 class="video-title">Morning Jazz &amp; Coffee ☕ Smooth Vibes</h3>
+              <div class="video-meta">
+                <span>Jazz Vibes</span>
+                <span>234K views</span>
+                <span>2 weeks ago</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="js/dark-mode.js"></script>
+</body>
+</html>
